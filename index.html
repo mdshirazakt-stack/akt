@@ -1147,11 +1147,14 @@
   }
   /* Cross-promo strip to iraqibiradari.com (home/search panel only) */
   .ib-cross { display:flex; align-items:stretch; gap:8px; flex-wrap:wrap; margin:0 0 12px; padding:8px 10px; background:var(--goldl); border:1px solid var(--gold2); border-radius:6px; }
+  .ib-cross-site { color:var(--gold); text-decoration:underline; text-underline-offset:2px; text-transform:none; letter-spacing:0.02em; font-size:0.8rem; }
+  .ib-cross-site:hover { color:var(--accent); }
+  .ib-arrow { display:inline-block; width:11px; height:11px; margin-left:4px; vertical-align:-1px; flex:none; }
   .ib-cross-label { flex:1 1 100%; font-family:'Lato',sans-serif; font-size:0.68rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:var(--accent); }
-  .ib-cross a { flex:1 1 150px; min-height:44px; display:flex; flex-direction:column; justify-content:center; padding:6px 12px; background:var(--surface); border:1px solid var(--border); border-radius:4px; text-decoration:none; color:var(--ink); transition:border-color .15s, box-shadow .15s; }
-  .ib-cross a:hover { border-color:var(--gold2); box-shadow:0 2px 8px rgba(154,111,47,0.2); }
-  .ib-cross a b { font-family:'Lato',sans-serif; font-size:0.86rem; color:var(--accent); }
-  .ib-cross a span { font-family:'Lato',sans-serif; font-size:0.74rem; color:var(--muted); line-height:1.3; }
+  .ib-cross > a { flex:1 1 150px; min-height:44px; display:flex; flex-direction:column; justify-content:center; padding:6px 12px; background:var(--surface); border:1px solid var(--border); border-radius:4px; text-decoration:none; color:var(--ink); transition:border-color .15s, box-shadow .15s; }
+  .ib-cross > a:hover { border-color:var(--gold2); box-shadow:0 2px 8px rgba(154,111,47,0.2); }
+  .ib-cross > a b { font-family:'Lato',sans-serif; font-size:0.86rem; color:var(--accent); }
+  .ib-cross > a > span { font-family:'Lato',sans-serif; font-size:0.74rem; color:var(--muted); line-height:1.3; }
 </style>
 </head>
 <body>
@@ -1369,10 +1372,10 @@
         </a>
       </div>
       <div class="ib-cross" role="navigation" aria-label="More from Iraqi Biradari">
-        <div class="ib-cross-label">More from Iraqi Biradari · iraqibiradari.com</div>
-        <a href="https://iraqibiradari.com/people/" target="_blank" rel="noopener" onclick="logActivity('iraqibiradari_crosslink','Opened Iraqi Biradari People',{})"><b>People ↗</b><span>Achievers and notable members of the Biradari</span></a>
-        <a href="https://iraqibiradari.com/culture/" target="_blank" rel="noopener" onclick="logActivity('iraqibiradari_crosslink','Opened Iraqi Biradari Stories',{})"><b>Culture &amp; Stories ↗</b><span>History, heritage and the stories of our families</span></a>
-        <a href="https://iraqibiradari.com/obituaries/" target="_blank" rel="noopener" onclick="logActivity('iraqibiradari_crosslink','Opened Iraqi Biradari Obituaries',{})"><b>Obituaries ↗</b><span>Remembering those who have passed away</span></a>
+        <div class="ib-cross-label">Visit <a class="ib-cross-site" href="https://iraqibiradari.com/" target="_blank" rel="noopener" onclick="logActivity('iraqibiradari_crosslink','Opened iraqibiradari.com',{})">iraqibiradari.com</a> to learn more</div>
+        <a href="https://iraqibiradari.com/people/" target="_blank" rel="noopener" onclick="logActivity('iraqibiradari_crosslink','Opened Iraqi Biradari People',{})"><b>People<svg class="ib-arrow" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg></b><span>Achievers and notable members of the Biradari</span></a>
+        <a href="https://iraqibiradari.com/culture/" target="_blank" rel="noopener" onclick="logActivity('iraqibiradari_crosslink','Opened Iraqi Biradari Stories',{})"><b>Culture &amp; Stories<svg class="ib-arrow" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg></b><span>History, heritage and the stories of our families</span></a>
+        <a href="https://iraqibiradari.com/obituaries/" target="_blank" rel="noopener" onclick="logActivity('iraqibiradari_crosslink','Opened Iraqi Biradari Obituaries',{})"><b>Obituaries<svg class="ib-arrow" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg></b><span>Remembering those who have passed away</span></a>
       </div>
       <div class="search-row">
         <div class="search-wrap">
